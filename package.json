@@ -1,0 +1,13 @@
+{
+  "name": "kttn6-exam",
+  "version": "1.0.0",
+  "description": "Website kiểm tra trực tuyến môn KHTN 6 - chủ đề Thực vật, có phát hiện rủi ro gian lận",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "uuid": "^9.0.1"
+  }
+}
